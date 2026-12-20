@@ -16,6 +16,8 @@ permalink: aipmwiki/docs/03-case-studies/aigc/readme
 - [AI 视频生成案例拆解:Sora 与 Veo 的两条路线](ai-video-generation.md) —— Sora退场时间与Veo产品状态、可用范围（进阶；动态范围见正文）。
 - [可灵与即梦:视频生成两条商业化路径](kling-vs-jimeng.md) —— 视频创作、素材控制与收费范围（进阶；动态范围见正文）。
 
+- [Ace Data Cloud 品牌 Studio：试用任务与订单归属](branded-ai-studio.md) —— 品牌双站、体验卡、成品验收与奖励口径。
+
 欢迎使用 [案例模板](../../../templates/case-study.md) 投稿更多案例。
 
 ## 选题建议
